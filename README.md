@@ -8,9 +8,9 @@ Historic masonry structures are irregular, and their surveys – laser scans and
 
 | Project | Description |
 |---|---|
-| **TetraFEM** | An Abaqus/CAE plug-in that turns laser or photogrammetric scans of archaeological structures into tetrahedral finite element models. Python (PyMeshLab, NumPy, SciPy). Paper in preparation; the code is not public yet. |
+| **Scan2Tet** | An Abaqus/CAE plug-in that turns laser or photogrammetric scans of archaeological structures into tetrahedral finite element models. Python (PyMeshLab, NumPy, SciPy). Paper in preparation; the code is not public yet. |
 
-👯 I develop TetraFEM with [Giovanni Castellazzi](https://github.com/gcastellazzi) and [Antonio Maria D'Altri](https://www.unibo.it/sitoweb/am.daltri) at DICAM, University of Bologna.
+👯 I develop Scan2Tet with [Giovanni Castellazzi](https://github.com/gcastellazzi) and [Antonio Maria D'Altri](https://www.unibo.it/sitoweb/am.daltri) at DICAM, University of Bologna.
 
 🧰 **Tools:** Abaqus · Python · PyMeshLab · Gmsh · Agisoft Metashape · CloudCompare · MeshLab · Revit · 3Muri
 
